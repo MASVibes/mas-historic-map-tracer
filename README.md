@@ -1,3 +1,7 @@
+<p align="center">
+  <img alt="MAS Historic Map Tracer" src="https://raw.githubusercontent.com/MASVibes/MASVibes/main/assets/repo-header-tracer.png" width="100%" />
+</p>
+
 # MAS Historic Map Tracer
 
 **Zero-Backend, AI-Assisted Archival Map Georeferencer, Thin-Plate Spline Rubber-Sheeter, Live Satellite QC & GPX Digitizer — Built for GitHub Pages.**
