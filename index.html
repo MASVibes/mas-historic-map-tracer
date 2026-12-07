@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAS Historic Map Tracer — AI-Assisted Georeferencer &amp; GPX Digitizer</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<header>
+  <div class="brand-wrap">
+    <span class="brand-badge">MAS</span>
+    <span class="brand">HISTORIC MAP TRACER</span>
+  </div>
+
+  <select id="mapSelect" title="Select Built-In Public Demo Map">
+    <option value="case01_thomas">Demo 01 — Bertram Thomas 1930–31 (RGS 1:3M)</option>
+    <option value="case02_philby">Demo 02 — H. St. John Philby 1932 (RGS 1:2M)</option>
+  </select>
+
+  <button id="btnLoadDemoGpx" title="Toggle verified demo GPX route overlay on the selected demo map">Demo GPX</button>
+  <button id="btnLoadMap" title="Upload any local archival map (.png / .jpg / .webp)">+ Load Map</button>
+  <input id="fileMapInput" type="file" accept="image/*" style="display:none" />
+  <button id="btnLoadGPX" title="Overlay any local .GPX file for QC verification">+ Overlay GPX</button>
+  <input id="fileGpxInput" type="file" accept=".gpx,.GPX" style="display:none" />
+
+  <div class="sep"></div>
+
+  <div class="view-tabs">
+    <button id="tabViewTrace" class="view-tab active">Trace Studio</button>
+    <button id="tabViewSat" class="view-tab">Live Satellite QC</button>
+  </div>
+
+  <div class="sep"></div>
+
+  <button id="btnTrace" class="active" title="Left-click to add route vertices (T)">Trace (T)</button>
+  <button id="btnWpt" title="Left-click to drop named well/camp waypoint (W)">Waypoint (W)</button>
+  <button id="btnGcp" title="Left-click to place Affine / TPS calibration GCPs (G)">Set GCPs (G)</button>
+  <button id="btnPan" title="Drag to pan map (or Right-Drag / Space+Drag)">Pan</button>
+  <div class="sep"></div>
+  <button id="btnUndo" title="Undo last vertex (Z)">Undo (Z)</button>
+  <button id="btnFit" title="Fit map to window (F)">Fit (F)</button>
+  <button id="btnNewLeg">+ Leg</button>
+  <div class="sep"></div>
+  <button id="btnExportGPX" class="primary">Export .GPX</button>
+  <button id="btnExportGeoJSON">GeoJSON</button>
+  <button id="btnClear" class="danger">Clear</button>
+</header>
+
+<div class="main">
+  <div class="stage">
+    <div id="canvasWrap">
+      <canvas id="mapCanvas"></canvas>
+      <div id="armedBanner"></div>
+      <div id="hud">Lat: — , Lon: — | Zoom: 100%</div>
+    </div>
+
+    <div id="satWrap">
+      <div id="satMap"></div>
+      <div class="sat-controls">
+        <span>Archival Map Opacity:</span>
+        <input id="satOpacity" type="range" min="0" max="1" step="0.05" value="0.65" />
+        <b id="satOpacityVal">65%</b>
+      </div>
+    </div>
+  </div>
+
+  <aside class="sidebar">
+    <div class="side-tabs">
+      <button class="side-tab active" data-pane="paneTrace">Trace</button>
+      <button class="side-tab" data-pane="paneCal">Georef / TPS</button>
+      <button class="side-tab" data-pane="paneAi">AI Assist</button>
+    </div>
+
+    <!-- PANE 1: TRACE -->
+    <div id="paneTrace" class="side-pane active">
+      <div class="card">
+        <h3>Active Trace Stats</h3>
+        <div class="stat"><span>Active Leg:</span><b id="stLeg">Leg 1</b></div>
+        <div class="stat"><span>Vertices:</span><b id="stPts">0</b></div>
+        <div class="stat"><span>Leg Length:</span><b id="stKm">0.0 km</b></div>
+        <div class="stat"><span>Total All Legs:</span><b id="stTotKm">0.0 km</b></div>
+      </div>
+
+      <div class="card">
+        <h3>Route Legs (Click to Switch)</h3>
+        <div id="legList"></div>
+      </div>
+
+      <div class="card">
+        <h3>Named Wells / Camps (<span id="wptCount">0</span>)</h3>
+        <div id="wptList" class="scroll-list"></div>
+      </div>
+
+      <div class="card help">
+        <h3>Quick Controls</h3>
+        • <b>Drag &amp; Drop</b> any archival `.png`/`.jpg` or `.gpx` onto canvas<br />
+        • <b>Scroll / Pinch</b>: Zoom up to `800%`<br />
+        • <b>Right-Drag</b> or <b><kbd>Space</kbd>+Drag</b>: Pan while tracing<br />
+        • <b>Live Satellite QC:</b> Switch top tab to verify your calibrated map &amp; GPX over ESRI Imagery!<br />
+        • <b><kbd>Z</kbd></b> Undo &nbsp;|&nbsp; <b><kbd>F</kbd></b> Fit &nbsp;|&nbsp; Auto-saved locally
+      </div>
+    </div>
+
+    <!-- PANE 2: GEOREFERENCING & TPS -->
+    <div id="paneCal" class="side-pane">
+      <div class="card">
+        <h3>Calibration Status <span id="calStatus" class="badge-ok">BBox Ready</span></h3>
+        <div class="stat"><span>Active Model:</span><b id="calMode">Bounding Box</b></div>
+        <div class="stat"><span>GCPs / RMS:</span><b id="calRms">—</b></div>
+        <div style="margin-top:6px;">
+          <label style="font-size:10px;color:#94a3b8;display:block;margin-bottom:2px;">Warp Solver</label>
+          <select id="solverSelect" style="width:100%;">
+            <option value="auto">Auto (4+ GCPs → Thin-Plate Spline, 3 → Affine)</option>
+            <option value="affine">Force Affine (3+ GCPs — rigid/sheared)</option>
+            <option value="tps">Force Thin-Plate Spline (4+ GCPs — rubber-sheet)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Bounding Box (Rectified Maps)</h3>
+        <div class="grid2">
+          <div><label>Lon Min (°E)</label><input id="inLonMin" type="number" step="0.01" /></div>
+          <div><label>Lon Max (°E)</label><input id="inLonMax" type="number" step="0.01" /></div>
+          <div><label>Lat Min (°N)</label><input id="inLatMin" type="number" step="0.01" /></div>
+          <div><label>Lat Max (°N)</label><input id="inLatMax" type="number" step="0.01" /></div>
+        </div>
+        <div class="row-btns">
+          <button id="btnApplyBBox" class="mini-btn" style="flex:1;">Apply BBox</button>
+          <button id="btnSaveCal" class="mini-btn">Save JSON</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Ground Control Points <button id="btnClearGcps" class="mini-btn">Clear</button></h3>
+        <div class="help" style="margin-bottom:6px;">
+          Press <b><kbd>G</kbd></b> (or use <b>AI Assist → Suggest Landmarks</b>) to click known physical landmarks or graticule crosses. <b>4+ GCPs</b> unlocks pure-JS <b>Thin-Plate Spline</b> rubber-sheeting to fix historic dead-reckoning drift!
+        </div>
+        <div id="gcpList" class="scroll-list"></div>
+      </div>
+    </div>
+
+    <!-- PANE 3: BYOK CLIENT-SIDE AI ASSISTANT -->
+    <div id="paneAi" class="side-pane">
+      <div class="card">
+        <h3>Client Credentials (BYOK) <span class="badge-ai">Local Only</span></h3>
+        <div class="help" style="margin-bottom:6px;">
+          Enter your own <b>Google Gemini API Key</b>. It stays strictly in your browser's <code>localStorage</code> and calls Gemini directly over HTTPS — zero backend servers.
+        </div>
+        <input id="inApiKey" type="password" placeholder="Paste Gemini API Key (AIza...)" style="width:100%;margin-bottom:5px;" />
+        <select id="inAiModel" style="width:100%;margin-bottom:6px;">
+          <option value="gemini-2.5-flash">gemini-2.5-flash (Fast &amp; Cost-Effective)</option>
+          <option value="gemini-2.5-pro">gemini-2.5-pro (Deep Cartographic Reasoning)</option>
+        </select>
+        <div class="row-btns">
+          <button id="btnSaveKey" class="mini-btn primary" style="flex:1;">Save Key Locally</button>
+          <button id="btnClearKey" class="mini-btn danger">Clear</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>AI Cartographic Actions</h3>
+        <div style="display:flex;flex-direction:column;gap:6px;">
+          <button id="btnAiAnalyze" class="ai-btn">1. AI Analyze Map &amp; Bounds</button>
+          <button id="btnAiLandmarks" class="ai-btn">2. AI Suggest Landmarks (1-Click GCPs)</button>
+          <button id="btnAiAudit" class="ai-btn">3. AI Audit Trace &amp; Drift QC</button>
+        </div>
+        <button id="btnApplyAiBounds" class="mini-btn primary" style="display:none;margin-top:6px;width:100%;">Apply AI-Estimated Bounds to BBox</button>
+        <div id="aiOutput" class="ai-output">Paste a Gemini API key above (or run manual georeferencing &amp; tracing without any key).</div>
+      </div>
+
+      <div class="card">
+        <h3>AI Landmark Checklist (1-Click GCP)</h3>
+        <div id="aiLandmarkList" class="scroll-list"></div>
+      </div>
+    </div>
+  </aside>
+</div>
+
+<footer class="mas-footer">
+  <span><b>MAS HISTORIC MAP TRACER</b> · Client-Side BYOK AI Georeferencer, TPS Rubber-Sheeter &amp; GPX Studio</span>
+  <span>© 2026 <b>Mukarram Ahmed Sultan (MAS)</b> · MIT License</span>
+</footer>
+
+<div id="toast" class="toast"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

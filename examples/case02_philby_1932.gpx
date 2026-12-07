@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" version="1.1" creator="gpx.py -- https://github.com/tkrajina/gpxpy">
+  <metadata>
+    <name>Case02_Philby_1932_RGS_1_2M_CleanSlate</name>
+    <desc>Clean-slate pixel trace from RGS 1:2,000,000 map (GJ Jan 1933). 2128.5 km, 37 stations.</desc>
+  </metadata>
+  <wpt lat="25.3667" lon="49.5833">
+    <ele>129.5</ele>
+    <name>P01 - Al-Hufuf (Start)</name>
+    <desc>1932-01-07 | +425 ft | Modern_Anchor | Departed Al-Ahsa after chronometer check at King Ibn Saud's radio station</desc>
+  </wpt>
+  <wpt lat="24.738" lon="50.793">
+    <ele>0.0</ele>
+    <name>P02 - Salwa (Gulf Coast)</name>
+    <desc>1932-01-10 | +0 ft | Modern_Anchor | Coastal staging palm grove at base of Qatar peninsula</desc>
+  </wpt>
+  <wpt lat="24.66389" lon="50.85226">
+    <ele>42.7</ele>
+    <name>P03 - Qarn Abu Wail (Sikak)</name>
+    <desc>1932-01-11 | +140 ft | RGS_1933_p141 | Isolated hillock photographed in The Empty Quarter (Plate 4a)</desc>
+  </wpt>
+  <wpt lat="24.46944" lon="50.86562">
+    <ele>36.6</ele>
+    <name>P04 - Anbak Spring</name>
+    <desc>1932-01-12 | +120 ft | RGS_1933_p141 | Spring with reeds &amp; palms south of Sikak</desc>
+  </wpt>
+  <wpt lat="23.83056" lon="50.34464">
+    <ele>137.2</ele>
+    <name>P05 - Wadi Sahba Crossing</name>
+    <desc>1932-01-14 | +450 ft | RGS_1933_p141 | Crossed Wadi Sahba channel heading SW toward Jabrin</desc>
+  </wpt>
+  <wpt lat="23.25" lon="48.9833">
+    <ele>173.7</ele>
+    <name>P06 - Jabrin Oasis (Yabrin)</name>
+    <desc>1932-01-16 | +570 ft | Modern_Anchor | Northern RAK gateway oasis (Umm al-Hamad); departed south Jan 21</desc>
+  </wpt>
+  <wpt lat="22.18491" lon="48.80156">
+    <ele>207.3</ele>
+    <name>P07 - Maqainama Well</name>
+    <desc>1932-01-25 | +680 ft | RGS_1933_p144 | Deep 171-ft Al-Murrah well; struck east into Ar-Rimal sands</desc>
+  </wpt>
+  <wpt lat="22.04131" lon="49.81323">
+    <ele>259.1</ele>
+    <name>P08 - Bir Fadhil</name>
+    <desc>1932-01-28 | +850 ft | RGS_1933_p145 | 120-ft sweet well right near 22°N 49.8°E; turned south Jan 29</desc>
+  </wpt>
+  <wpt lat="21.87984" lon="49.71281">
+    <ele>246.9</ele>
+    <name>P09 - Water Well Philby (KML)</name>
+    <desc>1932-01-29 | +810 ft | User_KML_Verified | Verified single-well waypoint (water_well_philby.kml) directly on RGS 1933 line</desc>
+  </wpt>
+  <wpt lat="21.7497" lon="49.70947">
+    <ele>260.6</ele>
+    <name>P10 - Numaila Well</name>
+    <desc>1932-01-30 | +855 ft | RGS_1933_p145 | Buried well 2 days south of Bir Fadhil; Neolithic flints &amp; shells</desc>
+  </wpt>
+  <wpt lat="21.57449" lon="49.64834">
+    <ele>245.4</ele>
+    <name>P11 - Irq Abu Layla</name>
+    <desc>1932-01-31 | +805 ft | Verified_Repo_f096 | Verified dune anchor directly on RGS 1933 southbound track</desc>
+  </wpt>
+  <wpt lat="21.48679" lon="49.56909">
+    <ele>243.8</ele>
+    <name>P12 - Tuwairifa Wells (KML)</name>
+    <desc>1932-02-01 | +800 ft | User_KML_Verified | Verified single-well waypoint (philby_tuwairifa_wells.kml); struck east to Wabar</desc>
+  </wpt>
+  <wpt lat="21.5045" lon="50.47143">
+    <ele>182.9</ele>
+    <name>P13 - Wabar / Al-Hadida Craters</name>
+    <desc>1932-02-02 | +600 ft | Verified_Repo_f091 | Historic discovery of iron meteorite craters &amp; silica glass (Hadida 1-4)</desc>
+  </wpt>
+  <wpt lat="21.68894" lon="50.68742">
+    <ele>233.2</ele>
+    <name>P14 - Faraja &amp; Umm al-Hadid</name>
+    <desc>1932-02-05 | +765 ft | RGS_1933_p145 | NE loop to Faraja (+765 ft) &amp; Umm al-Hadid (+590 ft) wells</desc>
+  </wpt>
+  <wpt lat="21.45808" lon="50.59663">
+    <ele>207.3</ele>
+    <name>P15 - Ibrahima Well</name>
+    <desc>1932-02-07 | +680 ft | RGS_1933_p145 | Southbound well below Wabar entering Ar-Rimal</desc>
+  </wpt>
+  <wpt lat="21.11786" lon="50.53178">
+    <ele>201.2</ele>
+    <name>P16 - Majari Tasrat / Ma'shiya</name>
+    <desc>1932-02-09 | +660 ft | RGS_1933_p145 | Interdune corridors tracking south-southeast</desc>
+  </wpt>
+  <wpt lat="20.78979" lon="50.6096">
+    <ele>240.8</ele>
+    <name>P17 - Khillat Judair</name>
+    <desc>1932-02-11 | +790 ft | RGS_1933_p145 | Shell deposit &amp; interdune depression</desc>
+  </wpt>
+  <wpt lat="20.46173" lon="50.68742">
+    <ele>222.5</ele>
+    <name>P18 - Uruq Bani Jallab</name>
+    <desc>1932-02-13 | +730 ft | RGS_1933_p145 | High dune belt descending toward Naifa</desc>
+  </wpt>
+  <wpt lat="20.15796" lon="50.90791">
+    <ele>160.0</ele>
+    <name>P19 - 'Ain Sala Well</name>
+    <desc>1932-02-15 | +525 ft | RGS_1933_p145 | Watering depression immediately NW of Naifa</desc>
+  </wpt>
+  <wpt lat="19.98785" lon="51.02464">
+    <ele>155.4</ele>
+    <name>P20 - Naifa Well (1st Visit)</name>
+    <desc>1932-02-16 | +510 ft | RGS_1933_p145 | Briny well &amp; booming 'singing sands' right near 20°N 51.0°E</desc>
+  </wpt>
+  <wpt lat="19.78129" lon="51.1284">
+    <ele>169.2</ele>
+    <name>P21 - Ziqirt Well</name>
+    <desc>1932-02-17 | +555 ft | RGS_1933_p145 | Great knife-edged sand cirque south of Naifa</desc>
+  </wpt>
+  <wpt lat="19.42892" lon="51.15435">
+    <ele>286.5</ele>
+    <name>P22 - Umm al-Qurun / Umm al-Tina</name>
+    <desc>1932-02-19 | +940 ft | RGS_1933_p145 | Gypsum &amp; bedrock exposures approaching Shanna</desc>
+  </wpt>
+  <wpt lat="19.0644" lon="51.08431">
+    <ele>281.9</ele>
+    <name>P23 - Shanna Well (Shared Pivot)</name>
+    <desc>1932-02-20 | +925 ft | RGS_1933_p145 | Shared deep well with Bertram Thomas (Jan 1931); launched westward push Feb 22</desc>
+  </wpt>
+  <wpt lat="19.10085" lon="50.85603">
+    <ele>283.5</ele>
+    <name>P24 - Bir ibn Suwailim / Mamura</name>
+    <desc>1932-02-22 | +930 ft | RGS_1933_p145 | Al-Qamair wells (+910–960 ft; Suwailem, Maamoura, Tarwa in user CSV)</desc>
+  </wpt>
+  <wpt lat="19.1616" lon="50.51881">
+    <ele>364.2</ele>
+    <name>P25 - Hibaka Qa'amiyat</name>
+    <desc>1932-02-24 | +1195 ft | RGS_1933_p145 | High sand downs heading WNW from Shanna</desc>
+  </wpt>
+  <wpt lat="19.29526" lon="50.07782">
+    <ele>374.9</ele>
+    <name>P26 - Abal Khadim</name>
+    <desc>1932-02-25 | +1230 ft | RGS_1933_p145 | Crossing 50°E westward into Hawaya</desc>
+  </wpt>
+  <wpt lat="19.38686" lon="49.60571">
+    <ele>442.0</ele>
+    <name>P27 - Qasbat Hawaya (Apex)</name>
+    <desc>1932-02-26 | +1450 ft | RGS_1933_p144 | High dune crest (+1,450 ft); camels collapsing</desc>
+  </wpt>
+  <wpt lat="19.58151" lon="49.24254">
+    <ele>408.4</ele>
+    <name>P28 - Khillat Hawaya (Abort Turn)</name>
+    <desc>1932-02-27 | +1340 ft | RGS_1933_p144 | Westernmost point of aborted push; forced retreat NE via Khillat Adraj</desc>
+  </wpt>
+  <wpt lat="19.84204" lon="50.4799">
+    <ele>338.3</ele>
+    <name>P29 - Khillat Adraj</name>
+    <desc>1932-02-29 | +1110 ft | RGS_1933_p145 | Retreat corridor heading ENE back to Naifa</desc>
+  </wpt>
+  <wpt lat="19.98785" lon="51.02464">
+    <ele>155.4</ele>
+    <name>P30 - Naifa Well (Retreat Regroup)</name>
+    <desc>1932-03-02 | +510 ft | RGS_1933_p145 | Watered surviving camels before final 375-mi waterless dash west</desc>
+  </wpt>
+  <wpt lat="20.18226" lon="50.06485">
+    <ele>307.8</ele>
+    <name>P31 - Bani Zainan</name>
+    <desc>1932-03-06 | +1010 ft | RGS_1933_p145 | Start of rapid WNW waterless crossing past 50°E</desc>
+  </wpt>
+  <wpt lat="20.3236" lon="49.3463">
+    <ele>359.7</ele>
+    <name>P32 - Hadbat al-Hawaya (North)</name>
+    <desc>1932-03-08 | +1180 ft | RGS_1933_p144 | Arcing north of 20.3°N across hard sand downs</desc>
+  </wpt>
+  <wpt lat="20.55474" lon="48.78859">
+    <ele>349.0</ele>
+    <name>P33 - Sahma Gravel Plain</name>
+    <desc>1932-03-09 | +1145 ft | RGS_1933_p144 | Northernmost apex of waterless dash (~20.55°N) on flat gravel plain</desc>
+  </wpt>
+  <wpt lat="20.50608" lon="48.32166">
+    <ele>414.5</ele>
+    <name>P34 - Bani Ma'aridh</name>
+    <desc>1932-03-10 | +1360 ft | RGS_1933_p144 | Sand-ridge belt separating Sahma from Abu Bahr</desc>
+  </wpt>
+  <wpt lat="20.3601" lon="47.88067">
+    <ele>457.2</ele>
+    <name>P35 - Abu Bahr Gravel Plain</name>
+    <desc>1932-03-11 | +1500 ft | RGS_1933_p144 | Vast flat waterless gravel plain (+1,345–1,645 ft)</desc>
+  </wpt>
+  <wpt lat="20.33293" lon="46.87938">
+    <ele>579.1</ele>
+    <name>P36 - Rumaila / Jiddat al-Farsha</name>
+    <desc>1932-03-13 | +1900 ft | RGS_1933_p143 | Final sand downs &amp; steppe (+1,870–2,125 ft) approaching Wadi ad-Dawasir</desc>
+  </wpt>
+  <wpt lat="20.47241" lon="45.5726">
+    <ele>650.7</ele>
+    <name>P37 - As-Sulayyil (Finish)</name>
+    <desc>1932-03-14 | +2135 ft | Verified_Repo_f091 | Completed historic waterless crossing on Mar 14, 1932 (+2,135 ft)</desc>
+  </wpt>
+  <trk>
+    <name>Philby 1932 Leg 1: Hufuf -&gt; Jabrin -&gt; Bir Fadhil -&gt; Wabar -&gt; Shanna</name>
+    <trkseg>
+      <trkpt lat="25.3667" lon="49.5833">
+        <ele>129.5</ele>
+      </trkpt>
+      <trkpt lat="25.233333" lon="49.943895">
+        <ele>106.7</ele>
+      </trkpt>
+      <trkpt lat="25.080556" lon="50.317927">
+        <ele>76.2</ele>
+      </trkpt>
+      <trkpt lat="24.738" lon="50.793">
+        <ele>0.0</ele>
+      </trkpt>
+      <trkpt lat="24.663889" lon="50.852258">
+        <ele>42.7</ele>
+      </trkpt>
+      <trkpt lat="24.469444" lon="50.865616">
+        <ele>36.6</ele>
+      </trkpt>
+      <trkpt lat="24.233333" lon="50.785466">
+        <ele>68.6</ele>
+      </trkpt>
+      <trkpt lat="24.038889" lon="50.571734">
+        <ele>126.5</ele>
+      </trkpt>
+      <trkpt lat="23.830556" lon="50.344643">
+        <ele>137.2</ele>
+      </trkpt>
+      <trkpt lat="23.594444" lon="49.997328">
+        <ele>146.3</ele>
+      </trkpt>
+      <trkpt lat="23.386111" lon="49.609939">
+        <ele>158.5</ele>
+      </trkpt>
+      <trkpt lat="23.25" lon="48.9833">
+        <ele>173.7</ele>
+      </trkpt>
+      <trkpt lat="22.659367" lon="48.801556">
+        <ele>187.5</ele>
+      </trkpt>
+      <trkpt lat="22.428224" lon="48.853437">
+        <ele>198.1</ele>
+      </trkpt>
+      <trkpt lat="22.184915" lon="48.801556">
+        <ele>207.3</ele>
+      </trkpt>
+      <trkpt lat="22.136253" lon="49.190661">
+        <ele>225.6</ele>
+      </trkpt>
+      <trkpt lat="22.075426" lon="49.579767">
+        <ele>243.8</ele>
+      </trkpt>
+      <trkpt lat="22.041312" lon="49.81323">
+        <ele>259.1</ele>
+      </trkpt>
+      <trkpt lat="21.87984" lon="49.71281">
+        <ele>246.9</ele>
+      </trkpt>
+      <trkpt lat="21.749696" lon="49.709468">
+        <ele>260.6</ele>
+      </trkpt>
+      <trkpt lat="21.57449" lon="49.64834">
+        <ele>245.4</ele>
+      </trkpt>
+      <trkpt lat="21.48679" lon="49.56909">
+        <ele>243.8</ele>
+      </trkpt>
+      <trkpt lat="21.494532" lon="50.02594">
+        <ele>216.4</ele>
+      </trkpt>
+      <trkpt lat="21.5045" lon="50.47143">
+        <ele>182.9</ele>
+      </trkpt>
+      <trkpt lat="21.688943" lon="50.687419">
+        <ele>233.2</ele>
+      </trkpt>
+      <trkpt lat="21.45808" lon="50.596628">
+        <ele>207.3</ele>
+      </trkpt>
+      <trkpt lat="21.117861" lon="50.531777">
+        <ele>201.2</ele>
+      </trkpt>
+      <trkpt lat="20.789793" lon="50.609598">
+        <ele>240.8</ele>
+      </trkpt>
+      <trkpt lat="20.461725" lon="50.687419">
+        <ele>222.5</ele>
+      </trkpt>
+      <trkpt lat="20.157959" lon="50.907912">
+        <ele>160.0</ele>
+      </trkpt>
+      <trkpt lat="19.987849" lon="51.024643">
+        <ele>155.4</ele>
+      </trkpt>
+      <trkpt lat="19.781288" lon="51.128405">
+        <ele>169.2</ele>
+      </trkpt>
+      <trkpt lat="19.428919" lon="51.154345">
+        <ele>286.5</ele>
+      </trkpt>
+      <trkpt lat="19.064399" lon="51.084306">
+        <ele>281.9</ele>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Philby 1932 Leg 2: Shanna -&gt; Hawaya -&gt; Adraj -&gt; Naifa Retreat</name>
+    <trkseg>
+      <trkpt lat="19.100851" lon="50.856031">
+        <ele>283.5</ele>
+      </trkpt>
+      <trkpt lat="19.161604" lon="50.518807">
+        <ele>364.2</ele>
+      </trkpt>
+      <trkpt lat="19.295261" lon="50.077821">
+        <ele>374.9</ele>
+      </trkpt>
+      <trkpt lat="19.386861" lon="49.605707">
+        <ele>442.0</ele>
+      </trkpt>
+      <trkpt lat="19.581509" lon="49.242542">
+        <ele>408.4</ele>
+      </trkpt>
+      <trkpt lat="19.671932" lon="49.98703">
+        <ele>365.8</ele>
+      </trkpt>
+      <trkpt lat="19.842041" lon="50.479896">
+        <ele>338.3</ele>
+      </trkpt>
+      <trkpt lat="19.987849" lon="51.024643">
+        <ele>155.4</ele>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Philby 1932 Leg 3: Naifa -&gt; Sahma -&gt; Abu Bahr -&gt; As-Sulayyil</name>
+    <trkseg>
+      <trkpt lat="20.036452" lon="50.596628">
+        <ele>259.1</ele>
+      </trkpt>
+      <trkpt lat="20.18226" lon="50.064851">
+        <ele>307.8</ele>
+      </trkpt>
+      <trkpt lat="20.323601" lon="49.346304">
+        <ele>359.7</ele>
+      </trkpt>
+      <trkpt lat="20.554745" lon="48.788586">
+        <ele>349.0</ele>
+      </trkpt>
+      <trkpt lat="20.506083" lon="48.32166">
+        <ele>414.5</ele>
+      </trkpt>
+      <trkpt lat="20.360097" lon="47.880674">
+        <ele>457.2</ele>
+      </trkpt>
+      <trkpt lat="20.36938" lon="47.540856">
+        <ele>518.2</ele>
+      </trkpt>
+      <trkpt lat="20.332928" lon="46.879377">
+        <ele>579.1</ele>
+      </trkpt>
+      <trkpt lat="20.320778" lon="46.412451">
+        <ele>624.8</ele>
+      </trkpt>
+      <trkpt lat="20.47241" lon="45.5726">
+        <ele>650.7</ele>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
