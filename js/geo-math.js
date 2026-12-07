@@ -212,8 +212,8 @@ function escXml(s) {
 /** Build standard GPX 1.1 XML string. */
 export function buildGpxXml(mapName, legs, wpts, calSummary) {
   let xml = `<?xml version="1.0" encoding="UTF-8"?>\n`;
-  xml += `<gpx version="1.1" creator="MAS Historic Map Tracer — © Mukarram Ahmed Sultan (MAS)" xmlns="http://www.topografix.com/GPX/1/1">\n`;
-  xml += `  <metadata>\n    <name>${escXml(mapName)}</name>\n    <desc>${escXml(calSummary)}</desc>\n    <author><name>Mukarram Ahmed Sultan (MAS) — MAS Historic Map Tracer</name></author>\n    <copyright author="Mukarram Ahmed Sultan (MAS)"><year>2026</year></copyright>\n  </metadata>\n`;
+  xml += `<gpx version="1.1" creator="MAS Historic Map Tracer — © MAS" xmlns="http://www.topografix.com/GPX/1/1">\n`;
+  xml += `  <metadata>\n    <name>${escXml(mapName)}</name>\n    <desc>${escXml(calSummary)}</desc>\n    <author><name>MAS — MAS Historic Map Tracer</name></author>\n    <copyright author="MAS"><year>2026</year></copyright>\n  </metadata>\n`;
   for (const w of wpts) {
     xml += `  <wpt lat="${w.lat.toFixed(6)}" lon="${w.lon.toFixed(6)}"><name>${escXml(w.name)}</name></wpt>\n`;
   }
@@ -251,7 +251,7 @@ export function buildGeoJson(legs, wpts) {
     type: "FeatureCollection",
     metadata: {
       generator: "MAS Historic Map Tracer",
-      copyright: "© 2026 Mukarram Ahmed Sultan (MAS)",
+      copyright: "© 2026 MAS",
     },
     features,
   }, null, 2);

@@ -13,7 +13,7 @@ MAS_Historic_Map_Tracer/
 ├── index.html                      # Main app entry point
 ├── .nojekyll                       # Disables Jekyll processing on GitHub Pages
 ├── .gitignore                      # Ignores .DS_Store & editor temp files
-├── LICENSE                         # MIT License (© 2026 Mukarram Ahmed Sultan)
+├── LICENSE                         # MIT License (© 2026 MAS)
 ├── README.md                       # Full user guide, shortcuts & feature docs
 ├── DEPLOY_TO_GITHUB.md             # This publishing handoff guide
 ├── css/
@@ -55,4 +55,4 @@ MAS_Historic_Map_Tracer/
      - Topographic contour drafting backdrop + subtle `MAS` watermark + gold compass rose render cleanly.
      - Both **Demo 01 (Thomas)** and **Demo 02 (Philby)** load with their **`Demo GPX`** overlays.
      - **`Live Satellite QC`** tab displays ESRI World Imagery + archival map opacity slider.
-     - Footer shows `© 2026 Mukarram Ahmed Sultan (MAS) · MIT License`.
+     - Footer shows `© 2026 MAS · MIT License`.

@@ -6,7 +6,7 @@
 
 **Zero-Backend, AI-Assisted Archival Map Georeferencer, Thin-Plate Spline Rubber-Sheeter, Live Satellite QC & GPX Digitizer — Built for GitHub Pages.**
 
-Created by **Mukarram Ahmed Sultan (MAS)** for digitizing historic expedition maps, desert crossings, and vintage cartography into accurate modern WGS84 `.GPX` and `.GeoJSON` tracks directly in the browser.
+Created by **MAS** for digitizing historic expedition maps, desert crossings, and vintage cartography into accurate modern WGS84 `.GPX` and `.GeoJSON` tracks directly in the browser.
 
 ---
 
@@ -89,5 +89,5 @@ See [DEPLOY_TO_GITHUB.md](DEPLOY_TO_GITHUB.md) for the exact step-by-step GitHub
 
 ## Copyright & License
 
-© 2026 **Mukarram Ahmed Sultan (MAS)**. Released under the **MIT License** (see [LICENSE](LICENSE)).  
+© 2026 **MAS**. Released under the **MIT License** (see [LICENSE](LICENSE)).  
 Demo archival maps are public-domain Royal Geographical Society (*The Geographical Journal*, 1931 & 1933) historical cartography.
